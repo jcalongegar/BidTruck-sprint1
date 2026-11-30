@@ -1,0 +1,110 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<TITLE>BidTruck - Publica tu carga</TITLE>
+<!-- Autor: Jorge Calonge -->
+<link href="estilo.css" type="text/css" rel="stylesheet"/>
+</HEAD>
+<BODY>
+<div id="pagina">
+
+<div id="cabecera">
+<A HREF="publicar.html"><img class="logo" src="logo.png"></A>
+<P class="marca"><span class="bid">Bid</span><span class="truck">Truck</span></P>
+<P class="lema"><I>Smarter bids. Better freight.</I></P>
+</div>
+
+<div id="menu">
+<span class="paso actual">1. Publica tu carga</span>
+<span class="paso">2. Precio estimado</span>
+<span class="paso">3. Ofertas</span>
+<span class="paso">4. Contrato y DeCA</span>
+</div>
+
+<div id="contenido">
+<div class="tarjeta">
+<H2>Publica tu carga</H2>
+<P class="suave">Cu&eacute;ntanos qu&eacute; quieres transportar y te diremos cu&aacute;nto deber&iacute;a costar.</P>
+
+<form action="precio.html" method="GET" name="carga" onsubmit="return validar()">
+<TABLE class="formulario">
+<TR>
+<TD>Origen<BR>
+<select name="origen" onchange="ponerKm()">
+<option value="">-- Elige ciudad --</option>
+<option value="zaragoza">Zaragoza</option>
+<option value="madrid">Madrid</option>
+<option value="barcelona">Barcelona</option>
+<option value="sevilla">Sevilla</option>
+<option value="valencia">Valencia</option>
+<option value="bilbao">Bilbao</option>
+</select>
+</TD>
+<TD>Destino<BR>
+<select name="destino" onchange="ponerKm()">
+<option value="">-- Elige ciudad --</option>
+<option value="zaragoza">Zaragoza</option>
+<option value="madrid">Madrid</option>
+<option value="barcelona">Barcelona</option>
+<option value="sevilla">Sevilla</option>
+<option value="valencia">Valencia</option>
+<option value="bilbao">Bilbao</option>
+</select>
+</TD>
+<TD>Distancia (km)<BR>
+<input name="km"><BR>
+</TD>
+</TR>
+</TABLE>
+<P><SMALL>La distancia se calcula sola (l&iacute;nea recta &times; 1,25). Si conoces la real, puedes escribirla.</SMALL></P>
+
+<TABLE class="formulario">
+<TR>
+<TD>Tipo de carga<BR>
+<select name="tipo" onchange="cambiarTipo()">
+<option value="general">General paletizada</option>
+<option value="fragil">Fr&aacute;gil</option>
+<option value="refrigerada">Alimentaci&oacute;n refrigerada</option>
+<option value="granel">L&iacute;quidos a granel</option>
+</select>
+</TD>
+<TD>Veh&iacute;culo<BR>
+<select name="vehiculo" onchange="cambiarVehiculo()">
+<option value="lona">Lona (articulado)</option>
+<option value="frigorifico">Frigor&iacute;fico</option>
+<option value="rigido">Cami&oacute;n r&iacute;gido</option>
+<option value="furgoneta">Furgoneta</option>
+<option value="cisterna">Cisterna</option>
+</select>
+</TD>
+<TD></TD>
+</TR>
+<TR>
+<TD>Pal&eacute;s<BR><input name="pales" value="20"></TD>
+<TD>Peso (t)<BR><input name="peso" value="12"></TD>
+<TD><SMALL id="capacidad"></SMALL></TD>
+</TR>
+<TR>
+<TD>Fecha de recogida<BR><input type="date" name="recogida" value="2026-12-01"></TD>
+<TD>Fecha de entrega<BR><input type="date" name="entrega" value="2026-12-04"></TD>
+<TD></TD>
+</TR>
+</TABLE>
+
+<P class="etiqueta">Observaciones<BR>
+<textarea name="observaciones" rows="3" cols="60"></textarea></P>
+
+<P id="error" class="error oculto"></P>
+<P><input class="boton" type="submit" value="Calcular precio"></P>
+</form>
+</div>
+</div>
+
+<P class="creditos"><SMALL>&copy; 2026 BidTruck &middot; Prototipo con datos simulados</SMALL></P>
+
+</div>
+<script src="comun.js"></script>
+<script src="publicar.js"></script>
+</BODY>
+</HTML>

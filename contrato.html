@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<TITLE>BidTruck - Contrato y DeCA</TITLE>
+<!-- Autor: Patricio Benavides -->
+<link href="estilo.css" type="text/css" rel="stylesheet"/>
+</HEAD>
+<BODY>
+<div id="pagina">
+
+<div id="cabecera">
+<A HREF="publicar.html"><img class="logo" src="logo.png"></A>
+<P class="marca"><span class="bid">Bid</span><span class="truck">Truck</span></P>
+<P class="lema"><I>Smarter bids. Better freight.</I></P>
+</div>
+
+<div id="menu">
+<span class="paso">1. Publica tu carga</span>
+<span class="paso">2. Precio estimado</span>
+<span class="paso">3. Ofertas</span>
+<span class="paso actual">4. Contrato y DeCA</span>
+</div>
+
+<!-- Solo se ve si se abre la pagina sin datos -->
+<div id="sinDatos" class="tarjeta oculto">
+<H3>Faltan datos</H3>
+<P>Para ver esta p&aacute;gina, completa antes los pasos anteriores.</P>
+<P><A class="boton" HREF="publicar.html">Publicar una carga</A></P>
+</div>
+
+<div id="contenido">
+<div class="tarjeta">
+<H2 id="adjudicado"></H2>
+<H3>Contrato de transporte</H3>
+<TABLE class="deca">
+<TR><TD class="campo">Partes</TD><TD id="cPartes"></TD></TR>
+<TR><TD class="campo">Objeto</TD><TD id="cObjeto"></TD></TR>
+<TR><TD class="campo">Plazo</TD><TD id="cPlazo"></TD></TR>
+<TR><TD class="campo">Precio adjudicado</TD><TD id="cPrecio"></TD></TR>
+<TR><TD class="campo">Comisi&oacute;n BidTruck (2 %)</TD><TD id="cComision"></TD></TR>
+</TABLE>
+<P><SMALL>El contrato se celebra directamente entre el cargador y el transportista.</SMALL></P>
+</div>
+
+<div class="tarjeta">
+<H3>Documento de control electr&oacute;nico (DeCA)</H3>
+<div class="der"><div id="qr" class="qr"></div><P class="centro"><SMALL>QR de muestra</SMALL></P></div>
+<TABLE class="deca">
+<TR><TD class="campo">Documento</TD><TD id="dNumero"></TD></TR>
+<TR><TD class="campo">Cargador</TD><TD>Tu empresa, S.L.</TD></TR>
+<TR><TD class="campo">Transportista</TD><TD id="dTransportista"></TD></TR>
+<TR><TD class="campo">Origen &rarr; destino</TD><TD id="dRuta"></TD></TR>
+<TR><TD class="campo">Mercanc&iacute;a</TD><TD id="dMercancia"></TD></TR>
+<TR><TD class="campo">Veh&iacute;culo</TD><TD id="dVehiculo"></TD></TR>
+<TR><TD class="campo">Recogida / entrega</TD><TD id="dFechas"></TD></TR>
+<TR><TD class="campo">Observaciones</TD><TD id="dObservaciones"></TD></TR>
+</TABLE>
+<P><SMALL>Simulaci&oacute;n. En producci&oacute;n el DeCA se emite con los campos de la Orden FOM/2861/2012
+antes del inicio del servicio.</SMALL></P>
+</div>
+
+<P><A class="boton-sec" id="volver" HREF="ofertas.html">Elegir otro transportista</A>
+<A class="boton" HREF="publicar.html">Publicar otra carga</A></P>
+</div>
+
+<P class="creditos"><SMALL>&copy; 2026 BidTruck &middot; Prototipo con datos simulados</SMALL></P>
+
+</div>
+<script src="comun.js"></script>
+<script src="contrato.js"></script>
+</BODY>
+</HTML>

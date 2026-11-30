@@ -1,0 +1,88 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<TITLE>BidTruck - Ofertas recibidas</TITLE>
+<!-- Autores: Laura Abad (ofertas y recomendacion) y Patricio Benavides (elegir y adjudicar) -->
+<link href="estilo.css" type="text/css" rel="stylesheet"/>
+</HEAD>
+<BODY>
+<div id="pagina">
+
+<div id="cabecera">
+<A HREF="publicar.html"><img class="logo" src="logo.png"></A>
+<P class="marca"><span class="bid">Bid</span><span class="truck">Truck</span></P>
+<P class="lema"><I>Smarter bids. Better freight.</I></P>
+</div>
+
+<div id="menu">
+<span class="paso">1. Publica tu carga</span>
+<span class="paso">2. Precio estimado</span>
+<span class="paso actual">3. Ofertas</span>
+<span class="paso">4. Contrato y DeCA</span>
+</div>
+
+<!-- Solo se ve si se abre la pagina sin datos -->
+<div id="sinDatos" class="tarjeta oculto">
+<H3>Faltan datos</H3>
+<P>Para ver esta p&aacute;gina, completa antes los pasos anteriores.</P>
+<P><A class="boton" HREF="publicar.html">Publicar una carga</A></P>
+</div>
+
+<div id="contenido">
+<div class="tarjeta">
+<H2>Ofertas recibidas</H2>
+<P class="suave" id="resumen"></P>
+<div id="tabla"></div>
+
+<div id="barra" class="barra"></div>
+<div class="extremos"><span class="izq" id="barraDesde"></span><span class="der" id="barraHasta"></span></div>
+<P><SMALL><span class="muestra">&nbsp;</span> rango de precio justo &nbsp;
+<span class="bajo">&#9679;</span> oferta dentro del rango &nbsp;
+<span class="alto">&#9679;</span> oferta fuera del rango</SMALL></P>
+</div>
+
+<div class="tarjeta">
+<H3>Recomendaci&oacute;n seg&uacute;n tus prioridades (TOPSIS)</H3>
+<P class="suave">Decide qu&eacute; es m&aacute;s importante para ti: elige un perfil o mueve las barras.</P>
+<form name="prioridades" onsubmit="return false">
+<P>
+<input class="pastilla" type="button" id="perfil-precio" value="Solo precio" onclick="ponerPerfil('precio')">
+<input class="pastilla" type="button" id="perfil-primero" value="Precio primero" onclick="ponerPerfil('primero')">
+<input class="pastilla" type="button" id="perfil-equilibrado" value="Equilibrado" onclick="ponerPerfil('equilibrado')">
+<input class="pastilla" type="button" id="perfil-urgente" value="Carga urgente" onclick="ponerPerfil('urgente')">
+</P>
+<TABLE class="pesos">
+<TR>
+<TD>Peso del precio<BR><TT><B id="pctPrecio"></B></TT><BR>
+<input type="range" min="0" max="100" name="pesoPrecio" value="0" onchange="recalcular('')"></TD>
+<TD>Peso del riesgo<BR><TT><B id="pctRiesgo"></B></TT><BR>
+<input type="range" min="0" max="100" name="pesoRiesgo" value="0" onchange="recalcular('')"></TD>
+<TD>Peso de la experiencia<BR><TT><B id="pctExperiencia"></B></TT><BR>
+<input type="range" min="0" max="100" name="pesoExperiencia" value="0" onchange="recalcular('')"></TD>
+</TR>
+</TABLE>
+</form>
+<P class="caja-rec" id="textoRec"></P>
+<P><SMALL>La recomendaci&oacute;n es informativa: la decisi&oacute;n final es tuya.</SMALL></P>
+</div>
+
+<div class="tarjeta">
+<H3>Elige transportista y adjudica</H3>
+<form action="contrato.html" method="GET" name="adjudicar" onsubmit="return validarEleccion()">
+<div id="lista"></div>
+<div id="ocultos"></div>
+<P id="aviso" class="suave">Marca el transportista al que quieres adjudicar la carga.</P>
+<P><A class="boton-sec" id="volver" HREF="precio.html">Volver al precio</A>
+<input class="boton" type="submit" value="Adjudicar"></P>
+</form>
+</div>
+</div>
+
+<P class="creditos"><SMALL>&copy; 2026 BidTruck &middot; Prototipo con datos simulados</SMALL></P>
+
+</div>
+<script src="comun.js"></script>
+<script src="ofertas.js"></script>
+</BODY>
+</HTML>

@@ -1,0 +1,158 @@
+/* =========================================================
+   estilo.css - BidTruck. La usan las cuatro paginas.
+   Origen de referencia:
+   - Aspecto (tema oscuro, tarjetas, pastillas, barra de precio):
+     demo de BidTruck del proyecto, bidtruck_demo.html, tema oscuro.
+   - Separar HTML y estilo: CSS Zen Garden (csszengarden.com).
+   - Ideas de W3.CSS (w3schools.com/w3css): contenido centrado con
+     ancho maximo (w3-content), esquinas redondeadas (w3-round),
+     botones (w3-button) y filas con linea (w3-bordered).
+   ========================================================= */
+
+BODY {
+  background-color: #0e1525;
+  color: #e6e9ef;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.5em;
+  margin: 0px;
+  padding: 24px;
+}
+
+#pagina { max-width: 920px; margin: 0px auto; }
+
+A { color: #5fcfb8; text-decoration: none; }
+H2 { font-size: 24px; margin: 0px 0px 8px 0px; }
+H3 { font-size: 19px; margin: 0px 0px 12px 0px; }
+TT { font-family: "Courier New", Courier, monospace; }
+SMALL { color: #9aa6bd; font-size: 13px; }
+
+.suave  { color: #9aa6bd; }
+.alto   { color: #f0a070; }
+.bajo   { color: #5fcfb8; }
+.centro { text-align: center; }
+.izq    { float: left; }
+.der    { float: right; }
+.oculto { display: none; }
+
+/* ---------- Cabecera y pasos ---------- */
+#cabecera { height: 84px; }
+.logo {
+  float: left;
+  width: 96px;
+  background-color: #ffffff;
+  padding: 6px;
+  border-radius: 10px;
+  margin: 0px 18px 0px 0px;
+}
+.marca { font-size: 34px; font-weight: 700; line-height: 1.2em; margin: 0px; }
+.bid   { color: #8fb0f0; }
+.truck { color: #5fcfb8; }
+.lema  { color: #9aa6bd; margin: 4px 0px; }
+
+#menu { margin: 0px 0px 22px 0px; }
+.paso {
+  display: inline-block;
+  color: #9aa6bd;
+  background-color: #151e31;
+  border: 1px solid #27324a;
+  border-radius: 20px;
+  padding: 5px 16px;
+  margin: 0px 4px 6px 0px;
+}
+.actual { color: #0e1525; background-color: #8fb0f0; font-weight: 700; }
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+  background-color: #151e31;
+  border: 1px solid #27324a;
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin: 0px 0px 22px 0px;
+}
+
+/* ---------- Formularios ---------- */
+.formulario TD { color: #c4cbd8; padding: 6px 18px 6px 0px; width: 240px; }
+.etiqueta { color: #c4cbd8; }
+INPUT, SELECT, TEXTAREA {
+  background-color: #0e1525;
+  color: #e6e9ef;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  border: 1px solid #27324a;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin: 4px 0px 0px 0px;
+}
+.formulario INPUT, .formulario SELECT { box-sizing: border-box; width: 230px; height: 40px; }
+INPUT[type="date"] { color-scheme: dark; }
+.error {
+  background-color: #3a2418;
+  color: #f0a070;
+  border: 1px solid #f0a070;
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+.boton, .boton-sec {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.2em;
+  border-radius: 8px;
+  padding: 11px 22px;
+  margin: 0px 8px 0px 0px;
+}
+.boton     { background-color: #5fcfb8; color: #0e1525; border: 1px solid #5fcfb8; }
+.boton-sec { background-color: #151e31; color: #e6e9ef; border: 1px solid #27324a; }
+.pastilla  { border-radius: 20px; padding: 9px 18px; font-weight: 700; margin: 0px 6px 6px 0px; }
+
+/* ---------- Precio y barra ---------- */
+.precio { color: #8fb0f0; font-size: 52px; font-weight: 700; line-height: 1.1em; margin: 14px 0px 6px 0px; }
+.barra { width: 780px; height: 46px; margin: 18px 0px 0px 0px; }
+.tramo {
+  float: left;
+  box-sizing: border-box;
+  height: 6px;
+  margin: 29px 0px 0px 0px;
+  background-color: #27324a;
+}
+.rango { height: 12px; margin: 26px 0px 0px 0px; background-color: #1f5e57; border: 1px solid #5fcfb8; }
+.punto { float: left; width: 14px; text-align: center; font-weight: 700; font-size: 13px; line-height: 20px; }
+.bola  { font-size: 22px; line-height: 22px; }
+.extremos { width: 662px; height: 24px; color: #9aa6bd; font-size: 13px; }
+.muestra { background-color: #1f5e57; border: 1px solid #5fcfb8; padding: 0px 10px; font-size: 9px; }
+
+/* ---------- Tablas ---------- */
+TABLE { border-collapse: collapse; }
+.ofertas { width: 100%; }
+.ofertas TD { border-bottom: 1px solid #27324a; padding: 12px 8px; }
+.ofertas .quien { white-space: nowrap; }   /* la estrella no salta de linea */
+.ofertas TT { white-space: nowrap; }   /* el simbolo del euro no salta de linea */
+.cabeza TD { color: #9aa6bd; font-size: 12px; line-height: 1.3em; }
+.medidor { width: 90px; height: 8px; background-color: #27324a; border-radius: 4px; }
+.relleno { width: 0px; height: 8px; background-color: #5fcfb8; border-radius: 4px; }
+
+.deca TD { border-bottom: 1px solid #27324a; padding: 8px 18px 8px 0px; }
+.campo { color: #9aa6bd; }
+.cifra { text-align: right; }
+
+/* ---------- Recomendacion y adjudicacion ---------- */
+.pesos TD { color: #c4cbd8; width: 260px; }
+.pesos INPUT { width: 210px; padding: 0px; accent-color: #5fcfb8; }
+.caja-rec {
+  background-color: #1d3460;
+  border-radius: 10px;
+  padding: 16px 20px;
+  font-size: 16px;
+  line-height: 1.6em;
+}
+.caja-adj { width: 100%; }
+.caja-adj TD { border-bottom: 1px solid #27324a; padding: 12px 14px; }
+.caja-adj INPUT { accent-color: #5fcfb8; }
+
+/* ---------- QR ---------- */
+.qr { background-color: #ffffff; padding: 10px; }
+.qr TD { width: 6px; height: 6px; padding: 0px; }
+
+.creditos { text-align: center; }

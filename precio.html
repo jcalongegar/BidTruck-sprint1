@@ -1,0 +1,64 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<TITLE>BidTruck - Precio estimado</TITLE>
+<!-- Autor: Jorge Calonge -->
+<link href="estilo.css" type="text/css" rel="stylesheet"/>
+</HEAD>
+<BODY>
+<div id="pagina">
+
+<div id="cabecera">
+<A HREF="publicar.html"><img class="logo" src="logo.png"></A>
+<P class="marca"><span class="bid">Bid</span><span class="truck">Truck</span></P>
+<P class="lema"><I>Smarter bids. Better freight.</I></P>
+</div>
+
+<div id="menu">
+<span class="paso">1. Publica tu carga</span>
+<span class="paso actual">2. Precio estimado</span>
+<span class="paso">3. Ofertas</span>
+<span class="paso">4. Contrato y DeCA</span>
+</div>
+
+<!-- Solo se ve si se abre la pagina sin datos -->
+<div id="sinDatos" class="tarjeta oculto">
+<H3>Faltan datos</H3>
+<P>Para ver esta p&aacute;gina, completa antes los pasos anteriores.</P>
+<P><A class="boton" HREF="publicar.html">Publicar una carga</A></P>
+</div>
+
+<div id="contenido">
+<div class="tarjeta">
+<H2>Precio estimado de tu carga</H2>
+<P class="suave" id="resumen"></P>
+
+<P class="precio" id="central"></P>
+<P class="suave"><TT id="rango"></TT></P>
+
+<div id="barra" class="barra"></div>
+<div class="extremos"><span class="izq" id="barraDesde"></span><span class="der" id="barraHasta"></span></div>
+<P><SMALL><span class="muestra">&nbsp;</span> rango de precio justo &nbsp;
+<span class="bajo">&#9679;</span> estimaci&oacute;n central</SMALL></P>
+</div>
+
+<div class="tarjeta">
+<H3>&iquest;De d&oacute;nde sale este precio?</H3>
+<div id="desglose"></div>
+<P><SMALL>El rango justo es la horquilla en la que una oferta se considera de mercado: si una puja queda por
+debajo, conviene mirar bien el riesgo; si queda por encima, es cara. En este prototipo el precio se calcula
+con una f&oacute;rmula que imita al modelo de Machine Learning (Gradient Boosting) del proyecto.</SMALL></P>
+</div>
+
+<P><A class="boton-sec" id="modificar" HREF="publicar.html">Modificar la carga</A>
+<A class="boton" id="siguiente" HREF="ofertas.html">Ver ofertas recibidas</A></P>
+</div>
+
+<P class="creditos"><SMALL>&copy; 2026 BidTruck &middot; Prototipo con datos simulados</SMALL></P>
+
+</div>
+<script src="comun.js"></script>
+<script src="precio.js"></script>
+</BODY>
+</HTML>
